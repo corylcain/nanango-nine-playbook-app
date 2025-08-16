@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nanango Nine Instructional Playbook</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    The header contains the school logo and title.  We've elevated the
+    branding by including East Harlem Scholars Academies’ logo and a
+    brief tagline.  The surrounding elements are styled in CSS to
+    align with the school colours.
+  -->
+  <header>
+    <img src="assets/logo.png" alt="East Harlem Scholars Academies logo" class="logo" />
+    <div class="title-block">
+      <h1>Nanango Nine Instructional Playbook</h1>
+      <p class="tagline">Unlock teaching excellence with evidence‑based strategies</p>
+    </div>
+  </header>
+  <!-- Hero section for a dramatic visual introduction.  The
+       background image is defined in the stylesheet and can easily
+       be swapped for other photos if desired. -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h2 class="hero-title">Explore the Nanango Nine</h2>
+      <p class="hero-subtitle">Your guide to high‑impact classroom practices</p>
+    </div>
+  </section>
+  <main>
+    <section id="table-of-contents">
+      <h2>Strategies</h2>
+      <div id="strategy-list"></div>
+    </section>
+    <section id="strategy-details" class="hidden">
+      <button id="back-btn">&larr; Back to Strategies</button>
+      <div id="strategy-content"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
